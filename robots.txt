@@ -1,0 +1,23 @@
+# robots.txt pour Perfect Parts Auto
+
+User-agent: *
+Allow: /
+
+# Fichiers à ne pas indexer
+Disallow: /script.js
+Disallow: /styles.css
+Disallow: /EMAILJS-SETUP.md
+Disallow: /README.md
+
+# Sitemap
+Sitemap: https://www.perfectpartsauto.com/sitemap.xml
+
+# Crawl-delay pour éviter la surcharge du serveur
+Crawl-delay: 1
+
+# Autoriser Google Images à indexer les images
+User-agent: Googlebot-Image
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
